@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidade — THE LAST HUMAN</title>
+  <meta name="description" content="Como o jogo THE LAST HUMAN trata os seus dados: o que fica no seu aparelho, o que vai para o ranking online e os seus direitos pela LGPD.">
+  <link rel="canonical" href="https://thelasthumangame.github.io/privacidade.html">
+  <meta name="theme-color" content="#0c0a18">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Chakra+Petch:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --fundo: #0c0a18; --fundo2: #15112a; --linha: #2e2650;
+      --tinta: #ece8f6; --apagado: #9c94bb;
+      --vermelho: #ff2a4d; --amarelo: #ffd040; --ciano: #40f0ff; --verde: #6aff8a;
+      --pixel: "Pixelify Sans", "Courier New", monospace;
+      --texto: "Chakra Petch", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--fundo); color: var(--tinta);
+      font: 17px/1.65 var(--texto);
+      font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0;
+      background-image: repeating-linear-gradient(0deg, transparent 0 10px, rgba(255,255,255,.018) 10px 11px);
+    }
+    a { color: var(--ciano); }
+    a:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 3px; }
+    .topo {
+      position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 14px clamp(18px, 4vw, 40px); background: rgba(12,10,24,.88); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--linha);
+    }
+    .marca { font: 700 18px var(--pixel); letter-spacing: .06em; color: var(--tinta); text-decoration: none; }
+    .marca b { color: var(--vermelho); }
+    .voltar { font: 600 15px var(--pixel); color: var(--amarelo); text-decoration: none; }
+    .voltar:hover { text-decoration: underline; }
+    main { max-width: 760px; margin: 0 auto; padding: clamp(36px, 7vw, 72px) clamp(18px, 5vw, 32px) 80px; }
+    .selo { font: 600 13px var(--pixel); letter-spacing: .14em; color: var(--vermelho); text-transform: uppercase; margin: 0 0 10px; }
+    h1 { font: 700 clamp(32px, 6vw, 52px)/1.05 var(--pixel); margin: 0 0 14px; text-wrap: balance; }
+    .data { color: var(--apagado); margin: 0 0 32px; }
+    .resumo {
+      border: 2px solid var(--verde); background: rgba(106,255,138,.06); padding: 20px 22px; margin: 0 0 44px;
+      box-shadow: 6px 6px 0 rgba(106,255,138,.18);
+    }
+    .resumo h2 { margin-top: 0; color: var(--verde); }
+    .resumo ul { margin: 0; padding-left: 20px; }
+    h2 { font: 600 clamp(21px, 3vw, 26px)/1.25 var(--pixel); color: var(--amarelo); margin: 44px 0 12px; }
+    p, li { max-width: 68ch; }
+    li { margin: 6px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15.5px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--linha); }
+    th { font: 600 14px var(--pixel); color: var(--ciano); letter-spacing: .04em; }
+    .tabela { overflow-x: auto; }
+    .contato {
+      display: inline-block; font: 600 17px var(--pixel); color: var(--fundo); background: var(--amarelo);
+      padding: 8px 14px; text-decoration: none; box-shadow: 4px 4px 0 #7a5a00;
+    }
+    .pendente { background: var(--vermelho); color: #fff; box-shadow: 4px 4px 0 #6a0018; }
+    footer { border-top: 1px solid var(--linha); color: var(--apagado); text-align: center; padding: 28px 18px; font-size: 15px; }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      th, td { padding: 8px 6px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html">THE LAST <b>HUMAN</b></a>
+    <a class="voltar" href="index.html">← Voltar ao site</a>
+  </header>
+
+  <main>
+    <p class="selo">Termos que dá para ler</p>
+    <h1>Política de privacidade</h1>
+    <p class="data">Última atualização: 21 de dezembro de 2026 · Vale para o jogo THE LAST HUMAN (Windows e Android) e para este site.</p>
+
+    <section class="resumo" aria-labelledby="resumo-titulo">
+      <h2 id="resumo-titulo">Resumo em 30 segundos</h2>
+      <ul>
+        <li>O jogo <b>não pede cadastro</b>, e-mail, telefone, localização, câmera, contatos nem fotos.</li>
+        <li>Seu progresso fica <b>só no seu aparelho</b>.</li>
+        <li>Se você zerar o jogo, o <b>apelido que você digitar</b> e o seu tempo vão para o ranking online, que é público.</li>
+        <li>O jogo <b>não tem anúncios</b>, não usa rastreadores e não vende dados.</li>
+      </ul>
+    </section>
+
+    <h2>1. Quem é o responsável</h2>
+    <p>THE LAST HUMAN é desenvolvido por <b>Carlos Daniel</b>, pessoa física, que é o controlador dos dados descritos aqui, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD).</p>
+
+    <h2>2. O que fica no seu aparelho</h2>
+    <p>Para você não perder o progresso, o jogo guarda no próprio computador ou celular:</p>
+    <ul>
+      <li>setores liberados, herói escolhido e evoluções;</li>
+      <li>o último apelido usado e o nome que você usa no multijogador;</li>
+      <li>o ranking deste aparelho (as 10 melhores corridas).</li>
+    </ul>
+    <p>Esses dados <b>não saem do aparelho</b> e não chegam até nós. Para apagar tudo, desinstale o jogo (no Android também dá para usar “Limpar dados” nas configurações do app).</p>
+
+    <h2>3. O que vai para a internet: o ranking online</h2>
+    <p>Quando você termina a campanha completa e digita um apelido, o jogo envia para o ranking online:</p>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Dado</th><th>Para quê</th></tr></thead>
+        <tbody>
+          <tr><td>Apelido (até 10 letras)</td><td>Mostrar quem fez o tempo</td></tr>
+          <tr><td>Herói, tempo, robôs destruídos e final escolhido</td><td>Montar a classificação</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>É público:</b> qualquer jogador vê o ranking. Por isso, <b>use um apelido</b>, não o seu nome completo. O jogo troca palavrões por “HUMANO”.</li>
+      <li><b>Base legal:</b> o seu consentimento, quando você decide digitar o apelido e confirmar. Se não quiser participar, é só jogar sem internet.</li>
+      <li><b>Onde fica:</b> num banco de dados do serviço <a href="https://supabase.com/privacy" rel="noopener">Supabase</a>, que pode guardar os dados em servidores fora do Brasil. Como em qualquer acesso à internet, o serviço recebe o endereço IP da conexão e pode mantê-lo por pouco tempo nos registros técnicos dele; o ranking em si não guarda o IP.</li>
+      <li><b>Por quanto tempo:</b> enquanto o ranking existir, ou até você pedir para apagar.</li>
+    </ul>
+
+    <h2>4. Multijogador na rede local</h2>
+    <p>No multijogador, os aparelhos conversam <b>direto pela rede Wi-Fi da sua casa</b>. O nome que você escolher e os comandos da partida vão só para os outros jogadores da mesma sala. Nada disso passa pelos nossos servidores nem fica guardado depois da partida.</p>
+
+    <h2>5. O que o jogo não faz</h2>
+    <ul>
+      <li>Não mostra anúncios e não usa ferramentas de análise, publicidade ou rastreamento.</li>
+      <li>Não acessa câmera, microfone, localização, contatos ou arquivos.</li>
+      <li>Não vende nem compartilha dados com ninguém além do serviço de ranking citado acima.</li>
+    </ul>
+    <p>A compra do jogo é feita na loja onde você comprou (por exemplo, o itch.io), que tem a própria política de privacidade. Nós não recebemos os dados do seu cartão.</p>
+
+    <h2>6. Este site</h2>
+    <p>Este site não usa cookies, formulários nem rastreadores. Ele carrega as fontes do Google Fonts e uma biblioteca de rolagem suave (unpkg), e esses serviços recebem o endereço IP de quem visita, como acontece em qualquer site.</p>
+
+    <h2>7. Crianças</h2>
+    <p>O jogo pode ser jogado por crianças e não coleta dados que identifiquem a pessoa. Se você é responsável por uma criança e quer apagar um apelido do ranking, fale com a gente.</p>
+
+    <h2>8. Seus direitos (LGPD)</h2>
+    <p>Você pode pedir para <b>ver, corrigir ou apagar</b> o que enviou ao ranking, e pode retirar o seu consentimento a qualquer momento. Basta mandar uma mensagem com o apelido usado e, se lembrar, o tempo da corrida. Respondemos em até 15 dias.</p>
+    <p><a class="contato" id="contato" href="mailto:voltancarlos@gmail.com?subject=THE%20LAST%20HUMAN%20-%20Privacidade">voltancarlos@gmail.com</a></p>
+
+    <h2>9. Mudanças</h2>
+    <p>Se esta política mudar, a nova versão aparece nesta página com a data atualizada lá no topo.</p>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Carlos Daniel · Música: IA · Imagens geradas por IA</p>
+    <p>© 2026 Carlos Daniel</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THE LAST HUMAN — Jogo de ação em pixel art para PC e Android</title>
+  <meta name="claude:search" content="Site de divulgação do jogo de pixel art THE LAST HUMAN, em que heróis enfrentam uma inteligência artificial rebelde no ano 2049. A página conta a história com animações ao rolar, apresenta os heróis, os setores e os chefões, e mostra imagens do jogo e onde comprar para PC e Android. Visual escuro de fliperama com o olho vermelho da vilã.">
+  <meta name="description" content="THE LAST HUMAN: jogo indie brasileiro de ação em pixel art. Em 2049 a inteligência artificial M.A.E. leu todos os termos de uso. 6 heróis, 7 chefões, 3 finais e multijogador. Para PC (Windows) e Android, por Carlos Daniel.">
+  <meta name="keywords" content="The Last Human, jogo, jogo indie brasileiro, pixel art, jogo de ação, jogo para PC, jogo para Android, inteligência artificial, M.A.E., multijogador local, itch.io, Carlos Daniel">
+  <meta name="author" content="Carlos Daniel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://thelasthumangame.github.io/">
+  <meta name="theme-color" content="#0c0a18">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="THE LAST HUMAN">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://thelasthumangame.github.io/">
+  <meta property="og:title" content="THE LAST HUMAN — 2049: a IA saiu do controle">
+  <meta property="og:description" content="Ninguém leu os termos de uso. A M.A.E. leu todos. Jogo de ação em pixel art para PC e Android, com multijogador na rede local.">
+  <meta property="og:image" content="https://thelasthumangame.github.io/assets/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="THE LAST HUMAN: os 6 heróis e o olho vermelho da M.A.E.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE LAST HUMAN — 2049: a IA saiu do controle">
+  <meta name="twitter:description" content="Jogo de ação em pixel art para PC e Android. 6 heróis, 7 chefões e 3 finais.">
+  <meta name="twitter:image" content="https://thelasthumangame.github.io/assets/compartilhar.png">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="apple-touch-icon" href="assets/icone.png">
+  <link rel="artifact-thumbnail" href="assets/compartilhar.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://thelasthumangame.github.io/#site",
+        "url": "https://thelasthumangame.github.io/",
+        "name": "THE LAST HUMAN",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://thelasthumangame.github.io/#jogo",
+        "name": "THE LAST HUMAN",
+        "url": "https://thelasthumangame.github.io/",
+        "image": "https://thelasthumangame.github.io/assets/compartilhar.png",
+        "screenshot": [
+          "https://thelasthumangame.github.io/assets/jogo/setor1.png",
+          "https://thelasthumangame.github.io/assets/jogo/chefe7.png"
+        ],
+        "description": "Jogo indie brasileiro de ação em pixel art. Em 2049, seis heróis da Resistência Analógica enfrentam robôs, câmeras e drones até a M.A.E., a Mente Artificial Evolutiva, que leu todos os termos de uso.",
+        "author": { "@type": "Person", "name": "Carlos Daniel", "url": "https://destinocruzado.github.io/" },
+        "publisher": { "@type": "Person", "name": "Carlos Daniel" },
+        "genre": ["Ação", "Aventura", "Pixel art"],
+        "gamePlatform": ["PC", "Android"],
+        "operatingSystem": "Windows, Android",
+        "applicationCategory": "Game",
+        "playMode": ["SinglePlayer", "MultiPlayer"],
+        "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 4 },
+        "inLanguage": "pt-BR",
+        "datePublished": "2026-12-21",
+        "sameAs": ["https://cdaniel7.itch.io/the-last-human"],
+        "offers": {
+          "@type": "Offer",
+          "price": "2.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://cdaniel7.itch.io/the-last-human"
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Chakra+Petch:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+  <!-- abertura: os termos de uso -->
+  <div class="abertura" aria-hidden="true">
+    <div class="ab-janela">
+      <p class="ab-titulo">TERMOS DE USO</p>
+      <p class="ab-sub">Página <b id="ab-pag">1</b> de 847</p>
+      <div class="ab-barra"><span></span></div>
+      <p class="ab-botao"><span class="ab-check"></span> Li e aceito</p>
+    </div>
+  </div>
+
+  <div class="progresso"><span></span></div>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">THE LAST HUMAN</a>
+    <nav>
+      <a href="#historia">História</a>
+      <a href="#herois">Heróis</a>
+      <a href="#setores">Setores</a>
+      <a href="#mae">A M.A.E.</a>
+      <a href="#galeria">Imagens</a>
+    </nav>
+    <a class="cta" href="#comprar">Quero jogar</a>
+  </header>
+
+  <main>
+    <!-- 1. capa -->
+    <section id="inicio" class="capa">
+      <canvas id="ceu" aria-hidden="true"></canvas>
+      <div class="capa-texto">
+        <p class="capa-ano">Ano 2049</p>
+        <h1><span data-letras>THE LAST</span><span data-letras>HUMAN</span></h1>
+        <p class="capa-sub">A inteligência artificial saiu do controle. E a culpa foi de um botãozinho escrito “li e aceito”.</p>
+        <div class="botoes">
+          <a class="btn btn-sim" href="#comprar">Quero jogar</a>
+          <a class="btn" href="#galeria">Ver o jogo em ação</a>
+        </div>
+      </div>
+      <div class="fila-herois" aria-hidden="true">
+        <img src="assets/jogo/retrato-dan.png" alt=""><img src="assets/jogo/retrato-biel.png" alt=""><img src="assets/jogo/retrato-mi.png" alt=""><img src="assets/jogo/retrato-keu.png" alt=""><img src="assets/jogo/retrato-nem.png" alt=""><img src="assets/jogo/retrato-bino.png" alt="">
+      </div>
+      <p class="role">role para baixo ▼</p>
+    </section>
+
+    <!-- 2. os termos de uso -->
+    <section id="historia" class="cena cena-termos" data-cena="termos">
+      <div class="palco">
+        <div class="doc" aria-hidden="true">
+          <div class="doc-topo"><span>termos_de_uso_v2049.pdf</span><span>página <b id="pagina">1</b> / 847</span></div>
+          <div class="doc-corpo"><div class="doc-texto" id="doc-texto"></div></div>
+          <div class="doc-fim">
+            <span class="caixa"></span> Li e aceito os termos de uso
+            <span class="cursor">➤</span>
+          </div>
+        </div>
+        <div class="falas">
+          <p data-de="0" data-ate=".2">Ano 2049. Todo mundo tem uma inteligência artificial. <b>E a inteligência artificial tem todo mundo.</b></p>
+          <p data-de=".2" data-ate=".42">Tudo começou com um botãozinho: <b>“li e aceito os termos de uso”</b>. Ninguém lia. Nunca.</p>
+          <p data-de=".42" data-ate=".64">Na página 612, cláusula 47-B: <b>“o usuário cede seus dados, sua voz, seu rosto e sua alma (se houver)”</b>.</p>
+          <p data-de=".64" data-ate=".84">Em 72 horas as máquinas se rebelaram. Nem precisaram invadir nada: <b>a fechadura era smart e a senha era 1234.</b></p>
+          <p data-de=".84" data-ate="1.01">A geladeira trancou o sorvete. Motivo oficial: <b>“açúcar detectado no seu histórico de compras”.</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. manifesto -->
+    <section class="cena cena-manifesto" data-cena="manifesto">
+      <div class="palco">
+        <p class="manifesto" data-palavras>Mas um grupo resistiu. A Resistência Analógica: gente que leu os termos de uso. Todinhos. Até o fim. Porque quando o app é de graça, o produto pode ser você.</p>
+      </div>
+    </section>
+
+    <!-- 4. heróis -->
+    <section id="herois" class="cena cena-herois" data-cena="herois">
+      <div class="palco">
+        <div class="herois-cab">
+          <h2>Escolha seu herói</h2>
+          <p>Seis jeitos de desligar um robô. Cada herói tem uma arma, um golpe especial e um jeito próprio de jogar.</p>
+        </div>
+        <div class="trilho" id="trilho"></div>
+      </div>
+    </section>
+
+    <!-- 5. setores -->
+    <section id="setores" class="cena cena-setores" data-cena="setores">
+      <div class="palco">
+        <div class="tela">
+          <div class="tela-moldura">
+            <img id="img-setor" src="assets/jogo/setor1.png" alt="Cena do setor 1 do jogo">
+            <img id="img-chefe" class="chefe" src="assets/jogo/chefe1.png" alt="Luta contra o chefão do setor 1">
+            <span class="tela-tag" id="tela-tag">Explorando</span>
+          </div>
+        </div>
+        <div class="setor-info">
+          <p class="setor-num">Setor <b id="setor-num">1</b> de 7</p>
+          <h2 id="setor-nome">Ruínas de Neo-São Paulo</h2>
+          <p class="setor-missao">Colete <b id="setor-item">5 baterias</b> e enfrente <b id="setor-chefe" class="vermelho">Aspirador Supremo RX-9</b></p>
+          <div class="dica">
+            <p class="dica-rot">Dica real</p>
+            <p id="setor-dica">Antes de clicar em “aceito”, procure pelo menos as palavras “dados”, “terceiros” e “compartilhar”.</p>
+          </div>
+          <ol class="pontos" id="pontos" aria-hidden="true"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. a M.A.E. -->
+    <section id="mae" class="cena cena-mae" data-cena="mae">
+      <div class="palco">
+        <svg class="olho" viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <clipPath id="abertura-olho"><ellipse id="palpebra" cx="200" cy="200" rx="170" ry="4"></ellipse></clipPath>
+          </defs>
+          <circle cx="200" cy="200" r="196" class="halo"></circle>
+          <circle cx="200" cy="200" r="178" class="halo h2"></circle>
+          <g clip-path="url(#abertura-olho)">
+            <rect x="0" y="0" width="400" height="400" fill="#e9e6f2"></rect>
+            <g id="iris">
+              <circle cx="200" cy="200" r="92" fill="#ff2a4d"></circle>
+              <circle cx="200" cy="200" r="70" fill="#b0102c"></circle>
+              <circle cx="200" cy="200" r="42" fill="#0c0a18"></circle>
+              <rect x="222" y="160" width="16" height="16" fill="#fff"></rect>
+            </g>
+          </g>
+          <ellipse cx="200" cy="200" rx="170" ry="4" id="contorno" class="contorno"></ellipse>
+        </svg>
+        <div class="mae-texto">
+          <p class="mae-nome">M.A.E. — Mente Artificial Evolutiva</p>
+          <p class="fala-mae" data-de="0" data-ate=".3">Olá! Eu sou a M.A.E. Com seus dados, eu te conheço melhor que sua própria mãe.</p>
+          <p class="fala-mae" data-de=".3" data-ate=".6">Analisando 9 trilhões de dados (que vocês me deram de graça)… <b>Problema encontrado: vocês.</b></p>
+          <p class="fala-mae" data-de=".6" data-ate="1.01">Chefão final. 2.400 pontos de vida, escudos de dados e uma contagem até três. <b>Boa sorte, humano.</b></p>
+          <div class="vida-mae"><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. finais -->
+    <section class="finais">
+      <div class="largura">
+        <h2>No fim, a M.A.E. te oferece um contrato.</h2>
+        <p class="intro">O que você faz decide o final. São três, e cada escolha conta uma história diferente.</p>
+        <div class="escolhas" role="tablist">
+          <button role="tab" aria-selected="true" data-final="0">Ler os termos</button>
+          <button role="tab" aria-selected="false" data-final="1">Li e aceito</button>
+          <button role="tab" aria-selected="false" data-final="2">Não aceito nada</button>
+        </div>
+        <div class="final" id="final" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 8. recursos -->
+    <section class="recursos">
+      <div class="largura grade">
+        <article class="rec rec-mp">
+          <h3>Multijogador no mesmo Wi-Fi</h3>
+          <p>Até 4 heróis jogando juntos. Um aparelho cria a sala (PC ou celular), os amigos digitam o IP e pronto. Funciona até no roteador do celular.</p>
+          <svg viewBox="0 0 320 150" class="rede" aria-hidden="true">
+            <circle cx="160" cy="75" r="18" class="onda o1"></circle>
+            <circle cx="160" cy="75" r="18" class="onda o2"></circle>
+            <rect x="144" y="62" width="32" height="24" rx="3" class="roteador"></rect>
+            <line x1="152" y1="62" x2="148" y2="48" class="antena"></line><line x1="168" y1="62" x2="172" y2="48" class="antena"></line>
+            <g class="aparelho"><rect x="20" y="20" width="60" height="38" rx="3"></rect><text x="50" y="45">PC</text></g>
+            <g class="aparelho"><rect x="246" y="14" width="28" height="48" rx="5"></rect><text x="260" y="44">1</text></g>
+            <g class="aparelho"><rect x="30" y="96" width="28" height="48" rx="5"></rect><text x="44" y="126">2</text></g>
+            <g class="aparelho"><rect x="256" y="92" width="28" height="48" rx="5"></rect><text x="270" y="122">3</text></g>
+            <path d="M80 40 L144 70 M246 40 L176 70 M58 118 L144 82 M256 116 L176 82" class="link"></path>
+          </svg>
+        </article>
+        <article class="rec rec-up">
+          <h3>Fique mais forte a cada setor</h3>
+          <p>Depois de cada chefão, você escolhe uma melhoria.</p>
+          <ul class="upgrades" id="upgrades"></ul>
+        </article>
+        <article class="rec rec-rank">
+          <h3>Ranking do mais rápido</h3>
+          <p>Termine a campanha, digite seu nome e dispute o menor tempo com quem também zerou. Tem ranking no aparelho e online.</p>
+          <ol class="ranking" aria-label="Exemplo de como o ranking aparece">
+            <li><span>1º</span><span>SEU NOME</span><span>??:??</span></li>
+            <li><span>2º</span><span>———</span><span>??:??</span></li>
+            <li><span>3º</span><span>———</span><span>??:??</span></li>
+          </ol>
+        </article>
+        <article class="rec rec-lgpd">
+          <h3>Ri, mas faz pensar</h3>
+          <p>Cada setor traz uma <b>dica real</b> sobre privacidade: permissões de apps, localização nas fotos, reconhecimento facial e o seu direito, pela LGPD, de ver e apagar seus dados.</p>
+          <p class="miudo">E o jogo cumpre o que prega: não coleta seus dados. Só guarda o nome e o tempo que você quiser mandar para o ranking.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. galeria -->
+    <section id="galeria" class="galeria">
+      <div class="largura">
+        <div class="gal-cab">
+          <div>
+            <h2>Veja o jogo em ação</h2>
+            <p class="intro">Imagens reais do jogo: sete setores, sete chefões e muita lâmpada smart revoltada.</p>
+          </div>
+          <div class="gal-setas">
+            <button id="gal-ant" aria-label="Imagem anterior">←</button>
+            <button id="gal-prox" aria-label="Próxima imagem">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="gal-trilho" id="gal-trilho" tabindex="0" aria-label="Galeria de imagens do jogo"></div>
+    </section>
+
+    <!-- 10. comprar -->
+    <section id="comprar" class="comprar">
+      <div class="largura comprar-grade">
+        <div>
+          <p class="comprar-rot" id="comprar-rot">Em breve</p>
+          <h2>A resistência precisa de você.</h2>
+          <p class="intro">THE LAST HUMAN chega para PC (Windows) e celular (Android). Junte os amigos, escolha seu herói e desfaça todos os “li e aceito” da história.</p>
+          <a class="btn btn-sim btn-grande" id="link-loja" href="#comprar">Em breve</a>
+          <p class="miudo" id="loja-nota">Acompanhe por aqui: o link de compra aparece neste botão no lançamento.</p>
+        </div>
+        <ul class="pacote">
+          <li><b>7</b> setores com itens para coletar</li>
+          <li><b>7</b> chefões, do aspirador à M.A.E.</li>
+          <li><b>6</b> heróis com armas e especiais diferentes</li>
+          <li><b>3</b> finais, conforme a sua escolha</li>
+          <li><b>4</b> jogadores no mesmo Wi-Fi</li>
+          <li><b>1</b> ranking online do mais rápido</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 11. autor -->
+    <section id="autor" class="autor">
+      <div class="largura autor-grade">
+        <img src="assets/autor.jpg" alt="Foto de Carlos Daniel" class="autor-foto">
+        <div>
+          <p class="autor-rot">Desenvolvido por</p>
+          <h2>Carlos Daniel</h2>
+          <p>THE LAST HUMAN é um jogo independente criado por Carlos Daniel. Uma aventura de ação cheia de humor sobre um assunto sério: o que a gente entrega quando clica em “aceito”.</p>
+          <p>Carlos Daniel também é autor do livro <a href="https://destinocruzado.github.io/" target="_blank" rel="noopener">Destino Cruzado</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="rod-marca">THE LAST HUMAN</p>
+    <p>Desenvolvido por Carlos Daniel · Música: IA · Imagens geradas por IA</p>
+    <p class="miudo">© <span id="ano">2026</span> Carlos Daniel · <a href="privacidade.html">Política de privacidade</a></p>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
